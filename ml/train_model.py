@@ -3,8 +3,7 @@ class Solution:
         nums.sort()
 
 
-                left = j + 1
-                right = n - 1
+        
 
               
                         while left < right and nums[left] == nums[left + 1]:
