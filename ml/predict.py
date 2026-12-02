@@ -1,5 +1,4 @@
-class Solution:
-    def search(self, nums: list[int], target: int) -> int:
+st[int], target: int) -> int:
         left, right = 0, len(nums) - 1
 
         while left <= right:
