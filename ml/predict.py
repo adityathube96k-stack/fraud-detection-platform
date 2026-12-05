@@ -8,11 +8,7 @@ st[int], target: int) -> int:
                 return mid
 
             # Left half is sorted
-            if nums[left] <= nums[mid]:
-                if nums[left] <= target < nums[mid]:
-                    right = mid - 1
-                else:
-                    left = mid + 1
+            if 
             # Right half is sorted
             else:
                 if nums[mid] < target <= nums[right]:
