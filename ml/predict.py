@@ -8,9 +8,4 @@ st[int], target: int) -> int:
                 return mid
 
             # Left half is sorted
-            if 
-            # Right half is sorted
-            else:
-
-        return -1
 
