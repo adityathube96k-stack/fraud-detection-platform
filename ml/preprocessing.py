@@ -12,7 +12,7 @@ class Solution:
                 p1 = i + j
                 p2 = i + j + 1
 
-                total = mul + result[p2]
+        
 
                 result[p2] = total % 10
                 result[p1] += total // 10
