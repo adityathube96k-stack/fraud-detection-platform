@@ -18,4 +18,4 @@ class Solution:
                 result[p1] += total // 10
 
         ans = ''.join(map(str, result)).lstrip('0')
-        return ans if ans else "0"
+        
