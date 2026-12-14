@@ -1,6 +1,6 @@
 class Solution:
     def multiply(self, num1: str, num2: str) -> str:
-        if num1 == "0" or num2 == "0":
+        if num1 == "0" or num "0":
             return "0"
 
         
