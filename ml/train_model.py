@@ -11,5 +11,3 @@
 
         return result
 class Solution:
-    def isValid(self, s: str) -> bool:
-        stack = []
