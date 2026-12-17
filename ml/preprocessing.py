@@ -15,4 +15,3 @@ class Solution:
         
 
                 result[p2] = total % 10
-                result[p1] += total // 
