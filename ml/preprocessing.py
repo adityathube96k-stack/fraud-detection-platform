@@ -14,4 +14,4 @@ class Solution:
 
         
 
-                result[p2] = total % 10
+    
