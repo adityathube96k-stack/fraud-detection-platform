@@ -9,7 +9,7 @@ class Solution:
             for j in range(n - 1, -1, -1):
                 mul = int(num1[i]) * int(num2[j])
 
-                p1 = i + j
+            
                 p2 = i + j + 1
 
         
