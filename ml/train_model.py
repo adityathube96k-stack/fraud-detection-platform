@@ -17,6 +17,3 @@ class Solution:
                 elif curr > target:
                     right -= 1
                 else:
-                    return curr
-
-        return closest
