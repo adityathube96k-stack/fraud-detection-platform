@@ -19,5 +19,4 @@ class Solution:
 
                 path.pop()
 
-        backtrack(0, [], 0)
-        return result
+
