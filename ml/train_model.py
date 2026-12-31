@@ -9,7 +9,7 @@ class Solution:
             while left < right:
                 curr = nums[i] + nums[left] + nums[right]
 
-                if abs(curr - target) < abs(closest - target):
+                
                     closest = curr
 
                 if curr < target:
