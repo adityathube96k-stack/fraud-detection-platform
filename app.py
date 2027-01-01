@@ -1,11 +1,6 @@
 class Solution:
     def combinationSum(self, candidates: List[int], target: int) -> List[List[int]]:
-        result = []
-
-        def backtrack(start, path, total):
-            if total == target:
-                result.append(path[:])
-                return
+        result = []\
 
             if total > target:
                 return
